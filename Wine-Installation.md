@@ -1,6 +1,5 @@
-me liek loonix
+me liek loonix, so here is a small guide
 
-## Create Wineprefix
 Here is small installation, it will:
  - create a wineprefix within your installation
  - create a launch-script
