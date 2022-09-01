@@ -1,7 +1,10 @@
 The gdb-server will run under wine with: mingw-w64-gdb
 our client will be gdb-multiarch
 
-
+0. launch `overlay.exe` with gdb via
+```console
+$ WINEDEBUG=-all wine /usr/i686-w64-mingw32/bin/gdbserver.exe localhost:12345 overlay.exe
+```
 1. open overlay.exe via debugger in ghidra
  right-click->Open With->Debugger
 2. create new connection
